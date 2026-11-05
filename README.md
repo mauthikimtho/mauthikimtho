@@ -1,11 +1,20 @@
 ## Hi there 👋, I'm Kim Tho
-🚀 Software Engineer  |🧩 Software Tester| 💻 Business Analyst | 🌏 Vietnam 
 
-I'm a results-oriented aspiring **Business Analyst** and **Software Tester** with a solid background in **full-stack development** and hands-on experience in building scalable web applications and real-time systems.  
-This technical foundation enables me to effectively bridge the gap between **business needs, quality assurance, and technical solutions**.  
+🧩 **Software Tester | QA Engineer**  
+🌏 Vietnam
 
-I’m passionate about **analyzing requirements**, **designing and executing test cases**, and **collaborating cross-functionally** to deliver high-quality, user-centric digital products.  
-Continuously improving both my **analytical** and **testing** skill sets, I aim to drive value through **data-informed decision-making, effective communication,** and **a commitment to product quality**.
+I'm a passionate **Software Tester** with a background in **Software Engineering** and hands-on experience in manual and automation testing. My technical foundation helps me understand software systems, analyze requirements, identify potential issues, and ensure product quality.
+
+🔍 I'm interested in:
+- Analyzing requirements and designing test cases.
+- Manual Testing: Functional, Regression, and UI Testing.
+- API Testing using Postman.
+- Automation Testing with Robot Framework.
+- Collaborating with cross-functional teams to deliver reliable software.
+
+🌱 I'm continuously learning and improving my technical and testing skills, with the goal of becoming a well-rounded **QA Engineer**.
+
+💡 *Always curious, eager to learn, and committed to software quality.*
 
 ## 🤝 Connect with me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mautho/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kimtho6328@gmail.com)
