@@ -59,9 +59,3 @@ I'm a Software Tester with a background in **Software Engineering** and hands-on
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![SVN](https://img.shields.io/badge/SVN-809CC9?style=for-the-badge&logo=subversion&logoColor=white)
 ![Agile Scrum](https://img.shields.io/badge/Agile_Scrum-0052CC?style=for-the-badge)
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mauthikimtho&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mauthikimtho&layout=compact&theme=radical)
